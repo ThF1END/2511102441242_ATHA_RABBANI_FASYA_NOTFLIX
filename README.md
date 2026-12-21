@@ -9,6 +9,6 @@ http://localhost/notflix/
 
 akun demo:  
 User:  
-ulil_gangx
+ulil_gangx  
 Password:  
 ozoi123
