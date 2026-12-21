@@ -7,8 +7,8 @@ untuk instalasi localhost cukup ketik:
 link
 http://localhost/notflix/
 
-akun demo:
-User:
+akun demo:  
+User:  
 ulil_gangx
-Password:
+Password:  
 ozoi123
